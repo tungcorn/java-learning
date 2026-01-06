@@ -1,0 +1,31 @@
+# Java/IntelliJ IDEA
+.idea/
+*.iml
+out/
+target/
+*.class
+
+# Build files
+build/
+dist/
+
+# Compiled files
+*.jar
+*.war
+*.ear
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQL JDBC driver (too large)
+sqljdbc_*/
+
+# Nested git repos - will handle separately
+DASach/.git/
+QLCD/.git/
+DADiem/.git/
+DATS/.git/
